@@ -1,0 +1,29 @@
+name: flutter_native_maps
+description: Native Apple MapKit and Google Maps views with one typed Flutter API for cameras, markers, polylines, and map gestures.
+version: 0.1.0-dev.1
+repository: https://github.com/cssdxc/flutter_native_maps
+publish_to: none
+
+environment:
+  sdk: ^3.14.4
+  flutter: '>=3.50.4'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_plugin_android_lifecycle: ^2.0.30
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  pigeon: 29.2.0
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: dev.flutternativemaps
+        pluginClass: FlutterNativeMapsPlugin
+      ios:
+        pluginClass: FlutterNativeMapsPlugin
